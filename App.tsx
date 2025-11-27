@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { FileUpload } from './components/FileUpload';
 import { BudgetTable } from './components/BudgetTable';
 import { BudgetChart } from './components/BudgetChart';
