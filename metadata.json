@@ -1,0 +1,5 @@
+{
+  "name": "Budget Efficiency Analyzer",
+  "description": "แอปพลิเคชันวิเคราะห์ข้อมูลการเบิกจ่ายงบทำการจากเอกสาร (PDF/Image) เพื่อประเมินประสิทธิภาพการใช้งบประมาณตามเกณฑ์ที่กำหนด",
+  "requestFramePermissions": []
+}
